@@ -1,0 +1,108 @@
+    body {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center; 
+        min-height: 100vh;       
+        font-family: sans-serif;
+        background-image: url('background\ stars.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-color: #00001C;
+    }
+
+    .card {
+        width: 400px;           
+        padding: 3.5rem 2rem;   
+        text-align: center;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+
+/*Inputs*/
+    .field {
+        margin-top: 1.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1em;
+        background-color: #FFC577;
+        border-radius: 8px;
+        padding: 1.2em 1.5em;
+    }
+
+    .input-icon {
+        height: 1.8em;
+        width: 1.8em;
+        fill: white;
+    }
+
+    .input-field {
+        background: none;
+        border: none;
+        outline: none;
+        width: 100%;
+        color: white;
+        font-size: 1.4em; 
+    }
+
+/*Text*/
+    .title {
+        margin-bottom: 2rem;
+        font-size: 3.5em;
+        font-weight: 700;
+        color: #00001C;
+    }
+
+/*Buttons*/
+    .btn {
+        width: 100%;       
+        margin: 2.5rem 0 1.5rem 0;
+        border: none;
+        border-radius: 8px;
+        font-weight: bold;
+        font-size: 1.4em;       
+        text-transform: uppercase;
+        padding: 1em;       
+        background-color: #FFC577;
+        color: white;
+        cursor: pointer;
+        transition: all .3s ease-in-out;
+    }
+
+    .btn-link {
+        color: #00001C;
+        display: block;
+        font-size: 1.1em;     
+        text-decoration: none;
+        transition: color .3s ease-out;
+    }
+
+    .field input:focus::placeholder {
+        opacity: 0;
+        transition: opacity .3s;
+    }
+
+    .btn:hover {
+        background-color: #00001C;
+        color: #FFC577;
+        transform: translateY(-3px);
+        box-shadow: 0 12px 30px rgba(140, 210, 253, 0.3);
+    }
+
+    .btn-link:hover {
+        color: #FFC577;
+    }
+
+    #textoconta{
+        font-size: 20px;
+        text-align: center;
+        color: #00001C;
+        text-decoration: none;
+        margin-top: 20px;
+        font-weight: bolder;
+    }

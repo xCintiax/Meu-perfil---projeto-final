@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="Design.css">
+</head>
+
+<body>
+
+    <h2 id="titulo">Formulario  de contacto</h2>
+    <div id="texto">
+            <form action="">
+                <label for="nome">Nome Completo</label>
+                <input id="dialogo" type="text" id="nome" name="nome" placeholder="Digita aqui o seu nome" required minlength="20" maxlength="70">
+
+            <div class="textosepa">
+                <label for="password">Password</label>
+                <input id="dialogo" type="password" id="password" name="password" placeholder="Coloque a sua password" required minlength="8">
+            </div>
+            
+            <div class="textosepa">
+                <label for="email">Email</label>
+                <input id="dialogo" type="email" id="email" name="email" placeholder="Digite aqui o seu email" required>
+            </div>
+
+            <div class="textosepa">
+                <label for="idade">Idade</label>
+                <input id="dialogo" type="number" id="idade" name="idade" placeholder="18" required step="1" max="100" min="18">
+            </div>
+
+            <div class="textosepa">
+                <label for="nascimento">Data de nascimento</label>
+                <input id="dialogo" type="date" id="nascimento" name="nascimento" required>
+            </div>
+
+            
+            <div class="textosepa">
+                <label for="nascimento">Pais</label>
+                <select id="dialogo" name="pais" id="pais" required>
+                    <option value="">Selecione um pais</option>
+                    <option value="Portugal">Potugal</option>
+                    <option value="Brasil">Brasil</option>
+                    <option value="Espanha">Espanha</option>
+                    <option value="Japão">Japão</option>
+                    <option value="Franca">França</option>
+                    <option value="EstadosUnidos">Estados Unidos</option>
+                </select>
+            </div>
+
+            <div class="perguntas">
+                <label for="Sexo">Sexo</label>
+                
+            <br>
+                <input type="radio" id="masculino" name="sexo" value="masculino">
+                <label for="masculino">Masculino</label>
+            
+                <input type="radio" id="femenino" name="sexo" value="femenino">
+                <label for="femenino">Femenino</label>
+            
+                <input type="radio" id="disser" name="sexo" value="disser">
+                <label for="disser">Prefiro não disser</label>
+            </div>
+                <label for="problemas">Problemas?</label>
+
+            <div class="perguntas">
+
+                <div class="form">
+                <input type="checkbox" id="imagem" name="problemas" value="imagem">
+                <label class="perguntas" for="imagem">Não dá para ver a imagem?</label>
+                </div>
+ 
+                <div class="form">
+                <input type="checkbox" id="pagina" name="problemas" value="pagina">
+                <label class="perguntas" for="pagina">A pagina não carrega?</label>
+                </div>
+
+                <div class="form">
+                <input type="checkbox" id="cor" name="problemas" value="cor">
+                <label class="perguntas" for="cor">Não dá para ver as cores do texto?</label>
+                </div>
+
+                <div class="form">
+                <input type="checkbox" id="tamanho" name="problemas" value="tamanho">
+                <label class="perguntas" for="tamanho">As letras estão demasiado pequenas?</label>
+                </div>
+            </div>
+
+            
+            <div class="texto">
+                <label for="problema">Os problemas são muito graves?</label>
+                <input type="range" id="problema" name="problema" min="0" max="20" value="0">
+            </div>
+
+            
+            <div class="mensagens">
+                <label for="mensagem">Opinião:</label>
+                <textarea id="mensagem" name="mensagem" ></textarea>
+            </div>
+
+            <div>
+                <button onclick="myFunction()" class="botao-customizado">Submeter</button>
+            </div>
+                <p id="demo"></p>
+
+                
+            </form>
+            <script src="avisos.js"></script>
+
+            <div id="textoconta">
+                <a href="perfil.html" id="textoconta">Voltar para o perfil</a>
+            </div>
+    </div>
+    
+</body>
+</html>
